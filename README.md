@@ -1,29 +1,57 @@
 # Bruno Catani
 
-Senior Software Developer by day. The rest of the time I reverse-engineer Fallout 4 VR and build the physics engine it should have shipped with.
+Senior Software Developer & AI Engineer, Brazil. Outside my day job, I reverse-engineer Fallout 4 VR and build physical interaction, weapon animation, graphics, and developer tools.
+
+[Documentation and guides](https://devartificial.pro) · [Mods and downloads](https://devartificial.pro/docs/rps-stack) · [YouTube](https://www.youtube.com/@devartificial)
 
 ---
 
-## ROCK / PAPER / SCISSORS
+## Fallout 4 VR
 
-Fallout 4 VR has very little documentation for its VR-specific internals — including its own build of Havok physics. Nothing like this stack existed for it, so I mapped the binary with Ghidra and raw disassembly and built the physics on top myself: real per-finger collision, two-handed grabbing, active ragdoll.
+My work brings physical hands, object and weapon interaction, animated reloads, climbing, and usable menus to the Commonwealth. The shared APIs and engine libraries let other modders build on that work.
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/brunocatani/ROCK/main/public/ROCK.png" width="48%" alt="ROCK">
-  <img src="https://raw.githubusercontent.com/brunocatani/SCISSORS/main/public/SCISSORS.png" width="48%" alt="SCISSORS">
-</p>
+<table>
+  <tr>
+    <th width="50%">ROCK</th>
+    <th width="50%">PAPER</th>
+  </tr>
+  <tr>
+    <td><a href="https://www.nexusmods.com/fallout4/mods/108881"><img src="https://raw.githubusercontent.com/brunocatani/ROCK/main/public/ROCK.png" width="100%" alt="ROCK: a glowing green rock on an orange background"></a></td>
+    <td><a href="https://www.nexusmods.com/fallout4/mods/108883"><img src="https://raw.githubusercontent.com/brunocatani/PAPER/main/.github/assets/paper-nexus.png" width="100%" alt="PAPER: a paper-crafted pistol on a teal background"></a></td>
+  </tr>
+</table>
 
 <p align="center">
   <a href="https://www.youtube.com/watch?v=tPaIzmZ9P0o&t=113s"><strong>Watch ROCK in action &rarr;</strong></a>
 </p>
 
-| Project | What it does |
-|---|---|
-| **[ROCK](https://github.com/brunocatani/ROCK)** | Physics-based hand interaction. Full per-bone/per-finger body collision, real weapon collision, two-hand grabbing, and object handling driven by actual Havok rigid-body physics instead of scripted animation. The core of the stack — everything else builds on it. |
-| **[SCISSORS](https://github.com/brunocatani/SCISSORS)** | Active ragdoll physics: damage, impulse, and full-body reaction running on top of ROCK's collision layer. |
-| **PAPER Toolkit** *(to be released)* | Toolkit for probing and mapping FO4VR weapon animations, and fully integrating with ROCK's weapon interactions. |
-| **[Collision Visualizer F4VR](https://github.com/brunocatani/CollisionVisualizerF4VR)** | The debugger I had to build to build the rest of this: renders every live Havok collision body, layer, and constraint directly into the VR headset. |
-| **[hFRIK](https://github.com/brunocatani/hFRIK)** | Not mine — I'm an active contributor to the VR body/skeleton engine ROCK is built on. |
+### Released mods
+
+Install the player downloads from Nexus Mods. The GitHub repositories contain source code and developer setup instructions.
+
+| Project | What it does | Links |
+| --- | --- | --- |
+| **ROCK** | Physical hands, finger/body/weapon collision, object grabbing, distant pulls, two-hand weapon handling, hand switching, grenades, and shoulder storage. | [Nexus](https://www.nexusmods.com/fallout4/mods/108881) · [Source](https://github.com/brunocatani/ROCK) |
+| **PAPER** | Restores visible reload and weapon-cycling animations. Hands follow the weapon's animations while ROCK handles its VR pose. | [Nexus](https://www.nexusmods.com/fallout4/mods/108883) · [Source](https://github.com/brunocatani/PAPER) |
+| **ROCK Wall Climbing** | Grab walls with either hand, climb, push off, and attempt ledge jumps using ROCK's surface interaction. | [Nexus](https://www.nexusmods.com/fallout4/mods/108940) · [Source](https://github.com/brunocatani/ROCK_wall_climbing) |
+| **RPS UI Framework** | Shared world-space panels, stereo composition, and controller input for VR menus. Its input works independently of ROCK. | [Nexus](https://www.nexusmods.com/fallout4/mods/108951) · [Source](https://github.com/brunocatani/RPS_UI_Framework) |
+| **RobCo PALM** | Configurable wheel menu for equipment, consumables, gestures, mod settings, and an item spawner. Uses RPS UI; ROCK adds physical interactions. | [Nexus](https://www.nexusmods.com/fallout4/mods/108954) · [Source](https://github.com/brunocatani/RobCo_PALM) |
+
+### Developer packages
+
+| Project | Availability | What it provides |
+| --- | --- | --- |
+| **[RPS Framework](https://github.com/brunocatani/RPS_Framework)** | Released | FO4VR native bindings, corrected VR layouts, and checked engine operations through the `RPS::Addresses` and `RPS::Runtime` static libraries. [Guide](https://devartificial.pro/docs/rps-framework). |
+| **[RPS SDK](https://github.com/brunocatani/RPS_SDK)** | Public source | Consumer headers, API references, and buildable examples for ROCK, PAPER, and RPS UI. [Guide](https://devartificial.pro/docs/rps-sdk). |
+
+### Tools and ongoing work
+
+| Project | Status | What it does |
+| --- | --- | --- |
+| **[Collision Visualizer F4VR](https://github.com/brunocatani/CollisionVisualizerF4VR)** | Released | Havok collision and physics-world visualization inside Fallout 4 VR for mod development. |
+| **[nifskope-cli](https://github.com/brunocatani/nifskope-cli)** | Fork | NifSkope with headless CLI and MCP support for NIF workflows. |
+| **[CSAH — Community Shaders at Home](https://github.com/brunocatani/CSAH)** | In development | Experimental lighting, materials, shadows, god rays, and DLAA/DLSS for Fallout 4 VR. |
+| **[PAPER Toolkit](https://github.com/brunocatani/PAPER_Toolkit)** | Experimental | Personal development tools for weapon-part motion and physical reload experiments. Not intended for normal gameplay. |
 
 ---
 
