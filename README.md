@@ -8,7 +8,7 @@ Senior Software Developer & AI Engineer, Brazil. Outside my day job, I reverse-e
 
 ## Fallout 4 VR
 
-My work brings physical hands, object and weapon interaction, animated reloads, climbing, and usable menus to the Commonwealth. The shared APIs and engine libraries let other modders build on that work.
+My work brings physical hands, object and weapon interaction, physical NPCs, animated reloads, climbing, and usable menus to the Commonwealth. The shared APIs and engine libraries let other modders build on that work.
 
 <table>
   <tr>
@@ -27,12 +27,13 @@ My work brings physical hands, object and weapon interaction, animated reloads, 
 
 ### Released mods
 
-Install the player downloads from Nexus Mods. The GitHub repositories contain source code and developer setup instructions.
+Install the player downloads from Nexus Mods; SCISSORS is on its GitHub releases page. The GitHub repositories contain source code and developer setup instructions, and [devartificial.pro](https://devartificial.pro) has the guides for every mod.
 
 | Project | What it does | Links |
 | --- | --- | --- |
 | **ROCK** | Physical hands, finger/body/weapon collision, object grabbing, distant pulls, two-hand weapon handling, hand switching, grenades, and shoulder storage. | [Nexus](https://www.nexusmods.com/fallout4/mods/108881) · [Source](https://github.com/brunocatani/ROCK) |
 | **PAPER** | Restores visible reload and weapon-cycling animations. Hands follow the weapon's animations while ROCK handles its VR pose. | [Nexus](https://www.nexusmods.com/fallout4/mods/108883) · [Source](https://github.com/brunocatani/PAPER) |
+| **SCISSORS** | NPC interactions for ROCK: hands and weapons collide with NPCs, every hit leaves a wound and blood, blades stab and cut, melee is physical, and nearby NPCs become bodies you can push, hold and lead. | [Download](https://github.com/brunocatani/SCISSORS/releases/latest) · [Source](https://github.com/brunocatani/SCISSORS) · [Guide](https://devartificial.pro/docs/rps-stack/scissors) |
 | **ROCK Wall Climbing** | Grab walls with either hand, climb, push off, and attempt ledge jumps using ROCK's surface interaction. | [Nexus](https://www.nexusmods.com/fallout4/mods/108940) · [Source](https://github.com/brunocatani/ROCK_wall_climbing) |
 | **RPS UI Framework** | Shared world-space panels, stereo composition, and controller input for VR menus. Its input works independently of ROCK. | [Nexus](https://www.nexusmods.com/fallout4/mods/108951) · [Source](https://github.com/brunocatani/RPS_UI_Framework) |
 | **RobCo PALM** | Configurable wheel menu for equipment, consumables, gestures, mod settings, and an item spawner. Uses RPS UI; ROCK adds physical interactions. | [Nexus](https://www.nexusmods.com/fallout4/mods/108954) · [Source](https://github.com/brunocatani/RobCo_PALM) |
