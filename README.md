@@ -1,6 +1,7 @@
 # Bruno Catani
 
-Senior AI and backend engineer in Brazil. I run open-weight models on local NVIDIA hardware and build the backend systems around them. Currently at SINNCTECH, a health-tech company serving Brazil's public health system (SUS).
+Senior AI and backend engineer in Brazil. I run open-weight models on local NVIDIA hardware and build the backend systems around them.
+
 [LinkedIn](https://www.linkedin.com/in/bruno-henrique-catani/) · [Email](mailto:brunohcatani@gmail.com) · [devartificial.pro](https://devartificial.pro) · [YouTube](https://www.youtube.com/@devartificial)
 
 ## Work
